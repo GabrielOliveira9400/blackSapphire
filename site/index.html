@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlackSapphire — IA que vende e atende pelo seu negócio</title>
+  <meta name="description" content="BlackSapphire cria produtos de IA para pequenos negócios: o Studio gera fotos de produto prontas para o Instagram e o Atende responde seus clientes no WhatsApp." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <!-- Navegação -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#" class="brand">
+        <svg viewBox="0 0 32 32" width="24" height="24" aria-hidden="true"><path d="M16 2 28 11 16 30 4 11Z" fill="#1e3a8a"/><path d="M16 2 22 11 16 30 10 11Z" fill="#3b6cf6"/><path d="M4 11h24" stroke="#93c5fd" stroke-width="1.2"/></svg>
+        BlackSapphire
+      </a>
+      <nav class="nav-links">
+        <a href="#produtos">Produtos</a>
+        <a href="#studio">Studio</a>
+        <a href="#atende">Atende</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#faq">Dúvidas</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="https://studio.blacksapphire.com.br/entrar" class="link-muted">Entrar</a>
+        <a href="#contato" class="btn btn-white btn-sm">Falar com a gente →</a>
+      </div>
+      <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <span class="pill-mono reveal"><span class="dot"></span> Inteligência artificial para pequenos negócios</span>
+      <h1 class="hero-title reveal">IA que vende e atende<br /><span class="grad">pelo seu negócio.</span></h1>
+      <p class="hero-sub reveal">
+        Fotos de produto prontas para o Instagram em minutos e um atendente que responde
+        seus clientes no WhatsApp a qualquer hora. Tudo com a sua marca.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#contato" class="btn btn-sapphire">Começar agora →</a>
+        <a href="#produtos" class="btn btn-ghost">Conhecer os produtos</a>
+      </div>
+      <p class="hero-foot mono reveal">Sem cartão para testar · Feito no Brasil · Suporte em português</p>
+
+      <!-- Mockup do Studio no hero -->
+      <div class="hero-shot reveal">
+        <div class="window">
+          <div class="window-bar">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <span class="mono url">studio.blacksapphire.com.br / criar</span>
+          </div>
+          <div class="studio-ui">
+            <aside class="studio-side">
+              <div class="side-brand">◆ Studio</div>
+              <div class="side-item active">Criar post</div>
+              <div class="side-item">Histórico</div>
+              <div class="side-item">Minha marca</div>
+              <div class="side-item">Pixie</div>
+              <div class="side-usage">
+                <span class="mono">Imagens no mês</span>
+                <div class="bar"><span style="width:38%"></span></div>
+                <span class="mono dim">23 de 60</span>
+              </div>
+            </aside>
+            <div class="studio-main">
+              <div class="studio-head">
+                <div>
+                  <div class="eyebrow mono">Nova geração</div>
+                  <div class="studio-title">Vela aromática · lavanda</div>
+                </div>
+                <div class="chips">
+                  <span class="chip on">Feed 4:5</span>
+                  <span class="chip">Stories 9:16</span>
+                </div>
+              </div>
+              <div class="gen-grid">
+                <div class="gen s1"><span class="prod"></span><span class="logo-tag">◆ sua marca</span></div>
+                <div class="gen s2"><span class="prod"></span><span class="logo-tag">◆ sua marca</span></div>
+                <div class="gen s3"><span class="prod"></span><span class="logo-tag">◆ sua marca</span></div>
+                <div class="gen s4"><span class="prod"></span><span class="logo-tag">◆ sua marca</span></div>
+                <div class="gen s5 loading"><span class="spinner"></span></div>
+                <div class="gen s6 loading"><span class="spinner"></span></div>
+              </div>
+              <div class="caption-box">
+                <div class="mono dim">Legenda sugerida</div>
+                <p>Noites mais calmas começam aqui. 🌿 Nossa vela de lavanda é feita à mão, com cera vegetal e 40 h de queima.</p>
+                <div class="tags"><span>#velaaromatica</span><span>#feitoamao</span><span>#decoracao</span><span>#lavanda</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faixa de canais / integrações -->
+    <section class="marquee-section">
+      <p class="center dim">Funciona onde seus clientes já estão.</p>
+      <div class="marquee">
+        <div class="marquee-track">
+          <span>Instagram Feed</span><span>Reels</span><span>Stories</span><span>WhatsApp Business</span><span>Catálogo</span><span>Google Agenda</span><span>Planilhas</span><span>Mercado Pago</span>
+          <span>Instagram Feed</span><span>Reels</span><span>Stories</span><span>WhatsApp Business</span><span>Catálogo</span><span>Google Agenda</span><span>Planilhas</span><span>Mercado Pago</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- O problema -->
+    <section class="section">
+      <div class="container narrow">
+        <span class="label mono">01 · O problema</span>
+        <h2 class="h2">Quem vende pelo Instagram vira fotógrafo, redator e atendente <span class="dim">ao mesmo tempo.</span></h2>
+        <p class="lead">
+          Produzir uma foto boa exige estúdio, luz e tempo. Depois vem a legenda, as hashtags e,
+          quando o post funciona, dezenas de mensagens perguntando preço, prazo e frete.
+          Metade chega fora do horário e a venda esfria.
+        </p>
+      </div>
+
+      <div class="container before-after">
+        <div class="ba-card">
+          <div class="ba-head mono"><span class="tag tag-red">Antes</span> Uma terça-feira comum</div>
+          <ul class="timeline">
+            <li><span class="mono t">09:00</span> Monta um fundo com cartolina e tenta acertar a luz da janela</li>
+            <li><span class="mono t">10:40</span> 47 fotos no celular, nenhuma parece de loja</li>
+            <li><span class="mono t">13:15</span> Legenda reescrita três vezes. Hashtags copiadas de outro perfil</li>
+            <li><span class="mono t">19:30</span> Post no ar. 18 mensagens perguntando “quanto custa?”</li>
+            <li><span class="mono t">23:50</span> Ainda respondendo. Cinco pessoas desistiram</li>
+          </ul>
+        </div>
+        <div class="ba-card ba-after">
+          <div class="ba-head mono"><span class="tag tag-blue">Com BlackSapphire</span> A mesma terça</div>
+          <ul class="timeline">
+            <li><span class="mono t">09:00</span> Uma foto simples do produto vira seis imagens de catálogo</li>
+            <li><span class="mono t">09:04</span> Legenda e hashtags prontas, com a logo aplicada</li>
+            <li><span class="mono t">09:10</span> Post agendado. Você volta a produzir</li>
+            <li><span class="mono t">19:30</span> O Atende responde preço e prazo e anota as encomendas</li>
+            <li><span class="mono t">23:50</span> Três pedidos fechados enquanto você dormia</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Produtos -->
+    <section class="section" id="produtos">
+      <div class="container">
+        <div class="center">
+          <span class="label mono">02 · Produtos</span>
+          <h2 class="h2">Dois produtos. <span class="dim">Uma marca só.</span></h2>
+          <p class="lead center-lead">Use um, use os dois. A sua marca, a sua logo e o seu tom de voz ficam guardados e valem em tudo.</p>
+        </div>
+        <div class="products">
+          <a href="#studio" class="product-card">
+            <div class="pc-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="12" cy="12" r="3.5"/><path d="M8 5l1.5-2h5L16 5"/></svg>
+            </div>
+            <span class="mono dim">BlackSapphire</span>
+            <h3>Studio</h3>
+            <p>Fotos profissionais de produto a partir de uma foto do celular. Seis cenários por geração, legenda, tags e hashtags para o Instagram.</p>
+            <ul class="mini-list">
+              <li>Feed 4:5 e Stories 9:16</li>
+              <li>Sua logo aplicada sem distorção</li>
+              <li>Pixie, a assistente que te guia</li>
+            </ul>
+            <span class="pc-link">Conhecer o Studio →</span>
+          </a>
+          <a href="#atende" class="product-card">
+            <div class="pc-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 18V7a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3H8l-4 3z"/><path d="M9 10h.01M12 10h.01M15 10h.01" stroke-linecap="round" stroke-width="2.4"/></svg>
+            </div>
+            <span class="mono dim">BlackSapphire</span>
+            <h3>Atende <span class="badge">Novo</span></h3>
+            <p>Um atendente de IA no seu WhatsApp que se adapta ao seu negócio: anota encomendas ou explica seus serviços e monta o pedido de orçamento.</p>
+            <ul class="mini-list">
+              <li>Encomendas: pedido, personalização e prazo</li>
+              <li>Serviços: detalhes, fotos e visita agendada</li>
+              <li>Passa para você com um resumo</li>
+            </ul>
+            <span class="pc-link">Conhecer o Atende →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Studio em detalhe -->
+    <section class="section" id="studio">
+      <div class="container split">
+        <div class="split-text">
+          <span class="label mono">Studio</span>
+          <h2 class="h2">Do celular para o catálogo <span class="dim">em quatro minutos.</span></h2>
+          <p class="lead">Envie até duas fotos do produto e uma descrição curta. A IA entende o que você vende, cria seis cenários diferentes e escreve o post.</p>
+          <div class="feature-list">
+            <div class="feature">
+              <span class="f-num mono">01</span>
+              <div><h4>Seis cenas por geração</h4><p>Ambientes pensados para o seu produto. Pode pedir todas no mesmo cenário para manter o feed consistente.</p></div>
+            </div>
+            <div class="feature">
+              <span class="f-num mono">02</span>
+              <div><h4>Legenda, tags e hashtags</h4><p>Texto pronto no tom da sua marca, com o nome do negócio e o seu @.</p></div>
+            </div>
+            <div class="feature">
+              <span class="f-num mono">03</span>
+              <div><h4>Logo sempre idêntica</h4><p>A logo não é desenhada pela IA: ela é aplicada por cima, na resolução original. Mude a posição sem gastar outra geração.</p></div>
+            </div>
+            <div class="feature">
+              <span class="f-num mono">04</span>
+              <div><h4>Pixie te acompanha</h4><p>A assistente mostra o caminho com tours guiados e preenche a tela por você quando você pede.</p></div>
+            </div>
+          </div>
+          <a href="#contato" class="btn btn-white">Testar o Studio →</a>
+        </div>
+
+        <div class="split-visual">
+          <div class="window">
+            <div class="window-bar">
+              <span class="dots"><i></i><i></i><i></i></span>
+              <span class="mono url">studio / minha marca</span>
+            </div>
+            <div class="transform">
+              <div class="tf-in">
+                <span class="mono dim">Sua foto</span>
+                <div class="raw-photo"><span class="prod"></span></div>
+              </div>
+              <div class="tf-arrow">
+                <svg viewBox="0 0 48 12" fill="none"><path d="M0 6h44m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.5"/></svg>
+                <span class="mono">IA</span>
+              </div>
+              <div class="tf-out">
+                <span class="mono dim">Resultado</span>
+                <div class="gen s2 big"><span class="prod"></span><span class="logo-tag">◆ sua marca</span></div>
+              </div>
+            </div>
+            <div class="pixie-row">
+              <span class="avatar">P</span>
+              <div class="bubble">Quer que eu deixe as seis no mesmo cenário? Fica ótimo num carrossel.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Atende em detalhe -->
+    <section class="section" id="atende">
+      <div class="container split reverse">
+        <div class="split-text">
+          <span class="label mono">Atende</span>
+          <h2 class="h2">Um atendente que entende <span class="dim">o jeito que você vende.</span></h2>
+          <p class="lead">Quem trabalha por encomenda precisa anotar pedido, personalização e prazo. Quem presta serviço precisa explicar o que faz e juntar as informações para o orçamento. O Atende faz os dois no WhatsApp e passa para você só o que precisa de você.</p>
+          <div class="feature-list">
+            <div class="feature">
+              <span class="f-num mono">01</span>
+              <div><h4>Um modelo para cada negócio</h4><p>Comece com o modelo de <b>Encomendas</b> ou de <b>Serviços</b> e ajuste com seus produtos, preços, prazos e regras. Sem programar nada.</p></div>
+            </div>
+            <div class="feature">
+              <span class="f-num mono">02</span>
+              <div><h4>Encomendas anotadas do jeito certo</h4><p>Produto, quantidade, personalização, data de entrega e sinal. Tudo vira uma ficha de pedido, sem se perder no meio da conversa.</p></div>
+            </div>
+            <div class="feature">
+              <span class="f-num mono">03</span>
+              <div><h4>Pedido de orçamento já completo</h4><p>Explica seus serviços, pede fotos, medidas e endereço e agenda a visita. Você recebe o pedido pronto para fazer o preço.</p></div>
+            </div>
+            <div class="feature">
+              <span class="f-num mono">04</span>
+              <div><h4>Você no controle</h4><p>Valor final, desconto e reclamação vão direto para você, com um resumo do que o cliente já disse.</p></div>
+            </div>
+          </div>
+          <a href="#contato" class="btn btn-white">Entrar na lista do Atende →</a>
+        </div>
+
+        <div class="split-visual">
+          <div class="mode-tabs" role="tablist" aria-label="Exemplos de atendimento">
+            <button class="mode-tab on" role="tab" aria-selected="true" data-mode="encomendas"><span class="mono">Encomendas</span> Artesanato</button>
+            <button class="mode-tab" role="tab" aria-selected="false" data-mode="servicos"><span class="mono">Serviços</span> Construção</button>
+          </div>
+          <div class="window">
+            <div class="window-bar">
+              <span class="dots"><i></i><i></i><i></i></span>
+              <span class="mono url">atende / conversas</span>
+            </div>
+
+            <!-- Exemplo 1: ateliê de artesanato (encomendas) -->
+            <div class="chat-ui" data-panel="encomendas">
+              <aside class="chat-list">
+                <div class="chat-filter mono"><span class="on">Todas</span><span>Agente</span><span>Comigo</span></div>
+                <div class="chat-item active"><span class="av a1">HS</span><div><b>Helena Souza</b><small>Pode confirmar!</small></div><span class="who agent">Agente</span></div>
+                <div class="chat-item"><span class="av a2">PR</span><div><b>Paulo Reis</b><small>Tem na cor verde?</small></div><span class="who agent">Agente</span></div>
+                <div class="chat-item"><span class="av a3">CD</span><div><b>Carla Dias</b><small>Consegue fazer até sexta?</small></div><span class="who you">Você</span></div>
+                <div class="chat-item"><span class="av a4">JS</span><div><b>João Souza</b><small>Sinal enviado ✅</small></div><span class="who agent">Agente</span></div>
+              </aside>
+              <div class="chat-thread">
+                <div class="thread-head"><b>Helena Souza</b><span class="mono dim">WhatsApp · online</span></div>
+                <div class="msgs">
+                  <div class="msg in">Oi! Vocês fazem as velas de lavanda personalizadas pra lembrancinha?</div>
+                  <div class="msg out"><span class="mono who-label">Atende</span>Fazemos sim! 🌿 Com etiqueta personalizada sai R$ 14 cada, mínimo de 20. A produção leva 10 dias úteis.</div>
+                  <div class="msg out img"><div class="gen s1 mini"><span class="prod"></span></div></div>
+                  <div class="msg in">Quero 40, pro chá de bebê da Helena, dia 20.</div>
+                  <div class="msg out"><span class="mono who-label">Atende</span>Anotado: 40 velas de lavanda, etiqueta “Chá da Helena”, entrega até dia 20. Total R$ 560, com sinal de 50% para começar. Posso confirmar?</div>
+                  <div class="system mono">Encomenda #318 criada · aguardando sinal</div>
+                </div>
+                <div class="composer"><span class="dim">Escreva uma mensagem</span><span class="send">↑</span></div>
+              </div>
+            </div>
+
+            <!-- Exemplo 2: empresa de construção (serviços) -->
+            <div class="chat-ui" data-panel="servicos" hidden>
+              <aside class="chat-list">
+                <div class="chat-filter mono"><span class="on">Todas</span><span>Agente</span><span>Comigo</span></div>
+                <div class="chat-item active"><span class="av a2">RM</span><div><b>Ricardo Melo</b><small>Sexta às 14h, fechado.</small></div><span class="who agent">Agente</span></div>
+                <div class="chat-item"><span class="av a4">AL</span><div><b>Ana Lima</b><small>Fazem laje também?</small></div><span class="who agent">Agente</span></div>
+                <div class="chat-item"><span class="av a3">TC</span><div><b>Tiago Costa</b><small>Achei o valor alto…</small></div><span class="who you">Você</span></div>
+                <div class="chat-item"><span class="av a1">BF</span><div><b>Bruna Faria</b><small>Mandei as medidas</small></div><span class="who agent">Agente</span></div>
+              </aside>
+              <div class="chat-thread">
+                <div class="thread-head"><b>Ricardo Melo</b><span class="mono dim">WhatsApp · online</span></div>
+                <div class="msgs">
+                  <div class="msg in">Boa tarde! Vocês fazem reforma de banheiro?</div>
+                  <div class="msg out"><span class="mono who-label">Atende</span>Fazemos! Troca de piso e revestimento, louças, box, hidráulica e elétrica. Para o orçamento: qual o tamanho e o que você quer trocar?</div>
+                  <div class="msg in">Uns 4 m². Piso, azulejo e o box.</div>
+                  <div class="msg out"><span class="mono who-label">Atende</span>Perfeito. Me manda 2 ou 3 fotos do banheiro e o bairro da obra?</div>
+                  <div class="msg in img"><div class="photo-bath"></div></div>
+                  <div class="msg out"><span class="mono who-label">Atende</span>Obrigado, Ricardo! Posso agendar a visita técnica? Tenho quinta às 9h ou sexta às 14h.</div>
+                  <div class="system mono">Pedido de orçamento enviado ao responsável · visita sex 14h</div>
+                </div>
+                <div class="composer"><span class="dim">Escreva uma mensagem</span><span class="send">↑</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Como funciona -->
+    <section class="section" id="como-funciona">
+      <div class="container">
+        <div class="center">
+          <span class="label mono">03 · Como funciona</span>
+          <h2 class="h2">Pronto no mesmo dia. <span class="dim">Sem instalar nada.</span></h2>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <span class="step-n mono">01</span>
+            <h4>Crie sua conta</h4>
+            <p>Entre pelo navegador, no computador ou no celular.</p>
+          </div>
+          <div class="step">
+            <span class="step-n mono">02</span>
+            <h4>Cadastre sua marca</h4>
+            <p>Nome, @ do Instagram e logo. Isso alimenta os dois produtos.</p>
+          </div>
+          <div class="step">
+            <span class="step-n mono">03</span>
+            <h4>Gere seu primeiro post</h4>
+            <p>Uma foto do produto e uma frase. A Pixie mostra o resto.</p>
+          </div>
+          <div class="step">
+            <span class="step-n mono">04</span>
+            <h4>Ligue o Atende</h4>
+            <p>Escolha o modelo (encomendas ou serviços), conecte o WhatsApp e revise as respostas antes de liberar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Para quem -->
+    <section class="section">
+      <div class="container">
+        <div class="center">
+          <span class="label mono">04 · Para quem</span>
+          <h2 class="h2">Feito para quem vende produto <span class="dim">ou presta serviço.</span></h2>
+        </div>
+        <div class="uses">
+          <div class="use"><span class="tag tag-violet mono">Encomendas</span><h4>Artesanato e ateliês</h4><p>Peças fotografadas como de catálogo e encomendas anotadas com personalização, quantidade e prazo.</p></div>
+          <div class="use"><span class="tag tag-blue mono">Serviços</span><h4>Construção e reformas</h4><p>Serviços explicados na hora, fotos e medidas coletadas e visita técnica agendada pelo WhatsApp.</p></div>
+          <div class="use"><span class="tag tag-violet mono">Encomendas</span><h4>Doces e confeitaria</h4><p>Bolos e kits que dão fome, e pedidos com sabor, tamanho e data de entrega.</p></div>
+          <div class="use"><span class="tag tag-blue mono">Serviços</span><h4>Salões e estúdios</h4><p>Dúvidas sobre cada serviço respondidas e horário marcado sem você parar o atendimento.</p></div>
+          <div class="use"><span class="tag tag-violet mono">Produtos</span><h4>Moda e acessórios</h4><p>Peças em cenários de editorial e respostas sobre tamanho, cor e troca.</p></div>
+          <div class="use"><span class="tag tag-blue mono">Serviços</span><h4>Manutenção e instalação</h4><p>Elétrica, marcenaria, ar-condicionado: o pedido chega descrito e com fotos.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Detalhes / garantias -->
+    <section class="section">
+      <div class="container">
+        <div class="center">
+          <span class="label mono">05 · Detalhes</span>
+          <h2 class="h2">O que vem junto, <span class="dim">sem custo extra.</span></h2>
+        </div>
+        <div class="details">
+          <div class="detail"><h5>Histórico completo</h5><p>Toda geração fica salva para baixar de novo quando quiser.</p></div>
+          <div class="detail"><h5>Conta só sua</h5><p>Suas fotos e conversas ficam isoladas na sua conta.</p></div>
+          <div class="detail"><h5>Dados protegidos</h5><p>Chaves de IA só no servidor. Arquivos com links temporários.</p></div>
+          <div class="detail"><h5>Limite transparente</h5><p>Você vê quantas imagens usou no mês, sem surpresa na fatura.</p></div>
+          <div class="detail"><h5>Regerar uma imagem</h5><p>Não gostou de uma das seis? Gere só ela de novo.</p></div>
+          <div class="detail"><h5>Suporte em português</h5><p>Gente de verdade para ajudar quando a Pixie não resolver.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container narrow">
+        <div class="center">
+          <span class="label mono">06 · Dúvidas</span>
+          <h2 class="h2">Perguntas frequentes</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Preciso saber fotografar ou ter equipamento?</summary>
+            <p>Não. Uma foto do celular com o produto bem visível já basta. O Studio cuida de cenário, luz e composição.</p>
+          </details>
+          <details>
+            <summary>A IA muda a minha logo?</summary>
+            <p>Nunca. A logo é aplicada por cima da imagem no momento do download, na resolução original, sempre igual.</p>
+          </details>
+          <details>
+            <summary>O Atende serve para o meu tipo de negócio?</summary>
+            <p>Ele tem dois modelos de partida. <b>Encomendas</b>, para quem produz sob pedido (artesanato, confeitaria, personalizados): anota produto, personalização, quantidade, prazo e sinal. <b>Serviços</b>, para quem presta serviço (construção, reformas, manutenção): explica o que você faz, coleta fotos, medidas e endereço e agenda a visita. Os dois são ajustados com as informações do seu negócio.</p>
+          </details>
+          <details>
+            <summary>O Atende passa orçamento sozinho?</summary>
+            <p>Só se você quiser. Em serviços, o normal é ele montar o pedido de orçamento com tudo o que o cliente informou e passar para você definir o valor.</p>
+          </details>
+          <details>
+            <summary>O Atende responde qualquer coisa sozinho?</summary>
+            <p>Só o que você liberar. Você define as regras e o que deve ir para uma pessoa. Quando ele passa a conversa, você recebe um resumo do que já foi falado.</p>
+          </details>
+          <details>
+            <summary>Funciona com meu número de WhatsApp atual?</summary>
+            <p>Sim, pela API oficial do WhatsApp Business. A gente acompanha a conexão com você.</p>
+          </details>
+          <details>
+            <summary>Posso usar só um dos produtos?</summary>
+            <p>Pode. Studio e Atende funcionam separados, e ficam melhores juntos: o Atende envia as fotos do Studio na conversa.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA final -->
+    <section class="section cta-section" id="contato">
+      <div class="container narrow center">
+        <div class="cta-gem" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="56" height="56"><path d="M16 2 28 11 16 30 4 11Z" fill="#1e3a8a"/><path d="M16 2 22 11 16 30 10 11Z" fill="#3b6cf6"/><path d="M4 11h24" stroke="#93c5fd" stroke-width="1.2"/></svg>
+        </div>
+        <h2 class="h2 big">Seu negócio merece <span class="grad">brilhar.</span></h2>
+        <p class="lead center-lead">Deixe seu WhatsApp ou e-mail e a gente libera seu acesso ao Studio e te avisa quando o Atende abrir.</p>
+        <fieldset class="interest" aria-label="Tenho interesse em">
+          <label><input type="radio" name="interest" value="studio" form="lead-form" /> <span>Studio</span></label>
+          <label><input type="radio" name="interest" value="atende" form="lead-form" /> <span>Atende</span></label>
+          <label><input type="radio" name="interest" value="ambos" form="lead-form" checked /> <span>Os dois</span></label>
+        </fieldset>
+        <form class="lead-form" id="lead-form" novalidate>
+          <input type="text" name="contato" placeholder="WhatsApp ou e-mail" required maxlength="160" autocomplete="email" aria-label="WhatsApp ou e-mail" />
+          <!-- Campo-isca: invisível para pessoas, robôs costumam preencher -->
+          <input type="text" name="empresa" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <button type="submit" class="btn btn-sapphire">Quero acesso →</button>
+          <p class="form-msg mono" role="status" aria-live="polite"></p>
+        </form>
+        <p class="hero-foot mono">Resposta em até 1 dia útil</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#" class="brand">
+          <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path d="M16 2 28 11 16 30 4 11Z" fill="#1e3a8a"/><path d="M16 2 22 11 16 30 10 11Z" fill="#3b6cf6"/><path d="M4 11h24" stroke="#93c5fd" stroke-width="1.2"/></svg>
+          BlackSapphire
+        </a>
+        <p class="dim small">IA para pequenos negócios venderem mais.</p>
+      </div>
+      <div class="footer-cols">
+        <div><h6 class="mono">Produtos</h6><a href="#studio">Studio</a><a href="#atende">Atende</a></div>
+        <div><h6 class="mono">Empresa</h6><a href="#como-funciona">Como funciona</a><a href="#faq">Dúvidas</a><a href="#contato">Contato</a></div>
+        <div><h6 class="mono">Legal</h6><a href="#">Termos de uso</a><a href="#">Privacidade (LGPD)</a></div>
+      </div>
+    </div>
+    <div class="container footer-bottom mono dim">© 2026 BlackSapphire · Feito no Brasil</div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

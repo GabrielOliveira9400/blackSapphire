@@ -1,0 +1,17 @@
+# O Studio tem repositório próprio (BlackSapphireStudio)
+/studio/
+
+# Supabase CLI (arquivos locais)
+supabase/.temp
+supabase/.branches
+
+# Variáveis de ambiente e chaves
+.env
+.env.*
+!.env.example
+
+# Editor e sistema
+.idea
+.vscode
+.claude
+.DS_Store
