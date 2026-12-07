@@ -486,3 +486,37 @@ body::before {
   background: #f4f4f2; border-radius: 3px 3px 10px 10px; box-shadow: 0 4px 6px rgba(0,0,0,.2);
 }
 .msgs b, .feature b, .faq b { font-weight: 600; color: var(--text); }
+
+/* ---------- Atende como CRM ---------- */
+.crm { margin-top: 6rem; }
+.crm-head { max-width: 720px; }
+.h3 { font-size: clamp(1.6rem, 3vw, 2.3rem); font-weight: 400; letter-spacing: -0.03em; line-height: 1.12; }
+.h3 .dim { color: var(--dim); }
+.crm-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 2.5rem; }
+.crm-card {
+  border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem;
+  background: rgba(255,255,255,.015); display: flex; flex-direction: column; gap: 0.5rem;
+}
+.crm-card-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.6rem; }
+.crm-card-head .mono { font-size: 0.68rem; }
+.crm-card h4 { font-weight: 500; font-size: 1.1rem; }
+.crm-card > p { color: var(--muted); font-size: 0.92rem; }
+.tag-green { background: rgba(74,222,128,.1); color: #86efac; }
+.tpl {
+  margin-top: auto; padding-top: 0.6rem;
+}
+.tpl p {
+  background: rgba(59,108,246,.16); border: 1px solid rgba(96,145,250,.25); border-radius: 12px 12px 12px 4px;
+  padding: 0.7rem 0.85rem; font-size: 0.85rem; color: #e6ecff; margin-top: 0.4rem;
+}
+.tpl b { font-weight: 600; color: #fff; }
+.tpl-tag { font-size: 0.62rem; color: var(--dim); }
+.tpl-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 0.35rem; margin-top: 0.35rem; }
+.tpl-btns span {
+  text-align: center; font-size: 0.8rem; color: var(--s-300); padding: 0.45rem;
+  border: 1px solid var(--line-2); border-radius: 10px; background: rgba(255,255,255,.02);
+}
+.crm-checks { list-style: none; margin-top: auto; padding-top: 0.8rem; display: flex; flex-direction: column; gap: 0.5rem; }
+.crm-checks li { font-size: 0.88rem; color: #cdd3e6; padding-left: 1.5rem; position: relative; }
+.crm-checks li::before { content: "✓"; position: absolute; left: 0; color: #86efac; font-weight: 600; }
+@media (max-width: 960px) { .crm-grid { grid-template-columns: 1fr; } .crm { margin-top: 4.5rem; } }

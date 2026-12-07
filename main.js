@@ -55,7 +55,7 @@ document.querySelectorAll(".nav-links a").forEach((a) =>
 
 // Revela elementos ao entrar na tela
 const toReveal = document.querySelectorAll(
-  ".reveal, .h2, .lead, .ba-card, .product-card, .window, .step, .use, .detail, .feature"
+  ".reveal, .h2, .h3, .lead, .ba-card, .product-card, .window, .step, .use, .detail, .feature, .crm-card"
 );
 toReveal.forEach((el) => el.classList.add("reveal"));
 const io = new IntersectionObserver(
